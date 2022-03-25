@@ -7,6 +7,8 @@ Squarespace also has a tendency to overwrite new changes to pages with the old s
 As we're all working on the website at the same time without built-in site-wide version control, things can potentially get messy. The main rule for development on the site is:
 *always come to this repo and run `make` at the end of each work session, and make sure that the resulting PR is approved by the team lead*.
 
+If it's your first time running `make`, make sure everything is already set up on your machine by first running: `make init`
+
 This will prevent us from accidentally making surprise updates to the production website that we weren't intending on making, and then accidentally leaving them there overnight.
 
 And that's it - and so with that, let's code! :)
